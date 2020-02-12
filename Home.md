@@ -1,9 +1,11 @@
-# Welcome to the failedprototypegame-135 wiki!
+# Welcome to Bunkernz wiki!
 
-Actual game name is still WIP :D
+Game name is still debatable.
 
-## THE game idea:
-In it's core its a multiplayer rpg, a fantasy place to go and hang out with your friends. The actual goal of the game is not to just fight monsters and raid dungeons, but also do other stuff around like being a baker, coal magnate. Basically to have activities beyond just fighting.
+## The game idea:
+You're stranded in a bunker and need to gather resources from the outside dungeons.
+
+In it's core its a multiplayer RPG, a fantasy place to go and hang out with your friends. The actual goal of the game is not to just fight monsters and raid dungeons, but also do other stuff around like being a baker, coal magnate. Basically to have activities beyond just fighting.
 
 Leveling system I see more towards Runescape/Eve Online than WoW style. Where you level up your individual skills instead of actually having character lvl 40. That could also be combined with stat leveling, where stuff like chopping wood would increase your strength, etc.
 
