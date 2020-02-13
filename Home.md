@@ -2,6 +2,7 @@
 Welcome to the wiki! This is the official GDD of the game.
 
 All the sections seen in this page can be changed; [open an issue](https://github.com/opendevleague/bunkernz/issues) under the label "enhancements" or "new concept" with your proposed addition or modification.
+
 You can also use the [shared Google drive folder](https://drive.google.com/drive/folders/1kKBTJNPWklZzvGdlHJD3pZX8TYhdqg7O) for prototyping ideas and concepts.
 
 ## Gameplay
