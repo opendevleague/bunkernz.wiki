@@ -32,7 +32,7 @@
 2. Use arrow functions over anonymous function expressions.
 3. Only surround arrow function parameters when necessary. <br />For example, `(x) => x + x` is wrong but the following are correct:
    1. `x => x + x`
-   2. `(x,y) => x + y`
+   2. `(x, y) => x + y`
    3. `<T>(x: T, y: T) => x === y`
 4. Always surround loop and conditional bodies with curly braces, unless the body only has one line. Always start the body on a new line.
 5. Open curly braces always go on the same line as whatever necessitates them.
@@ -43,3 +43,4 @@
 7. Use a single declaration per variable statement <br />(i.e. use `let x = 1; let y = 2;` over `let x = 1, y = 2;`).
 8. `else` goes on the same line from the closing curly brace.
 9. Use 4 spaces per indentation.
+10. Apply a line break after any class declaration.
